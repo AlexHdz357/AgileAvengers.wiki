@@ -1,10 +1,10 @@
 # Agile Avengers
 ## Roles de Equipo
-* Project Manager:
-* Front-End Developer:
-* Back-End Developer:
-* Front-End Developer:
-* Back-End Developer: 
+* Product Owner: Natalia Sofía Salgado García 
+* Scrum Master: Alejandro Hernández Villaseñor 
+* Front-End Developer: Javier Carlos Ayala
+* Back-End Developer: Fabián Treviño Villarreal
+* Front & Back Developer: José Miguel Guerrero Jiménez 
 
 ## Misión
 Empoderamos a las startups con inteligencia artificial para transformar la manera en que se comunican con sus clientes. Nuestro software transcribe conversaciones en tiempo real y analiza emociones para proporcionar insights accionables. Ayudamos a los equipos de soporte a tomar decisiones proactivas, reducir tiempos de respuesta y mejorar la satisfacción del cliente, convirtiendo cada interacción en una oportunidad para fidelizar y fortalecer la reputación de la empresa.
