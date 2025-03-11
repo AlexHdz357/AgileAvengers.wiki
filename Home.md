@@ -10,7 +10,7 @@
 Nuestra misión es empoderar a las startups con inteligencia artificial para transformar la manera en que se comunican con sus clientes. Buscamos ayudar a los equipos de soporte a tomar decisiones proactivas, reducir tiempos de respuesta y mejorar la satisfacción del cliente, convirtiendo cada interacción en una oportunidad para fidelizar y fortalecer la reputación de la empresa.
 
 ## Visión
-Nuestra visión es revolucionar el servicio al cliente con inteligencia artificial. Nuestro software no sólo transcribe conversaciones en tiempo real, sino que también detecta emociones y patrones de satisfacción o frustración. Con esta información, los equipos de soporte pueden tomar decisiones proactivas, reducir tiempos de respuesta y convertir cada interacción en una oportunidad para fidelizar clientes y mejorar la reputación de la empresa. Al proporcionar a las startups una herramienta poderosa y escalable, les ayudamos a crecer con una atención al cliente eficiente, empática y basada en datos.
+Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteligencia artificial, transformando la manera en que las empresas interactúan con sus clientes, mejorando la eficiencia, empatía y calidad del servicio.
 
 ## Valores
 * Innovación centrada en el usuario: Nos esforzamos por desarrollar soluciones innovadoras que realmente resuelvan las necesidades de nuestros usuarios.
