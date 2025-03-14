@@ -19,3 +19,7 @@ Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteli
 * Colaboración: Fomentamos un entorno de trabajo colaborativo donde la comunicación abierta y el trabajo en equipo son esenciales.
 * Transparencia: Practicamos la transparencia en todos nuestros procesos y decisiones. Queremos que nuestros clientes y usuarios comprendan cómo funcionan nuestros productos y cómo se utilizan sus datos.
 
+## Documentos
+* Documento de requerimientos: https://docs.google.com/document/d/1azSupoQUIDPAeirnYYZGDaz4hB5EjWJm2jG2UtgL-SQ/edit?usp=sharing
+* Documento de planeación: https://docs.google.com/document/d/1kLo7E-kcZNZI5SR5KrKzaLTShf_Oy-Npws4P5nPE67I/edit?usp=sharing
+
